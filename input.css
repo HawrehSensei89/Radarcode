@@ -13,7 +13,8 @@
     --color-accent-600: #ea580c;
     --color-ink: #111827;
     --color-paper: #f8fafc;
-    --color-border: #e5e7eb;
+    --color-gray: #e5e7eb;
+    --color-gray-500: #64748b;
 
     --radius-card: 1rem;
     --radius-pill: 999px;
@@ -25,17 +26,4 @@
 @font-face {
     font-family: Vazirmatn;
     src: url("./assets/font/Vazirmatn-Medium.ttf");
-    font-weight: 400;
-}
-
-@font-face {
-    font-family: Vazirmatn;
-    src: url("./assets/font/Vazirmatn-Medium.ttf");
-    font-weight: 600;
-}
-
-@font-face {
-    font-family: Vazirmatn;
-    src: url("./assets/font/Vazirmatn-Medium.ttf");
-    font-weight: 800;
 }

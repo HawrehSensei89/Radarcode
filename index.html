@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>رادارکد | خبر های به روز درمورد دنیای تکنولوژی</title>
+    <title>رادارکد | اخبار فناوری بدون حاشیه</title>
     <link
       href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css"
       rel="stylesheet"
@@ -18,21 +18,51 @@
       <p class="text-brand-50 self-center font-light">مدل های جدید ai</p>
     </section>
 
-    <!-- ! Header -->
-     
-    <header class="flex justify-between gap-4 border border-border px-5 py-2.5 content-center">
+    <!-- ! === ==== === Header === ==== === -->
+
+    <header
+      class="flex justify-between gap-4 border border-gray px-5 py-2.5 content-center"
+      id="header"
+    >
       <section class="flex gap-2.5 my-auto">
         <img src="assets/icons/favicon.svg" alt="icon" class="size-8" />
         <div class="flex self-center">
-          <h1 class="text-xl">
+          <h1 class="text-xl font-black">
             رادار
-            <h1 class="text-accent-600 text-xl">کد</h1>
+            <h1 class="text-accent-600 text-xl font-black">کد</h1>
           </h1>
         </div>
       </section>
-      <section class="my-auto">
-        <i class="ri-search-line border border-border p-2.5 rounded-xl"></i>
+      <section class="my-auto cursor-pointer">
+        <a href="#header"
+          ><i class="ri-search-line border border-gray p-2.5 rounded-xl"></i
+        ></a>
       </section>
     </header>
+
+    <!-- ! === ==== === Main Content === ==== === -->
+
+    <main class="bg-paper">
+      <!-- * === ==== === Search Box === ==== === -->
+      <section class="flex flex-col items-center gap-3 px-5 py-7">
+        <h2 class="text-[#c2410c]">اخبار فناوری، بدون حاشیه</h2>
+        <h1 class="text-ink font-black text-3xl">آینده را زودتر بخوانید</h1>
+        <p class="text-gray-500 font-light text-[15px]">
+          هوش مصنوعی، برنامه‌نویسی و فناوری روز
+        </p>
+        <input
+          type="text"
+          class="p-2 rounded-[10px] placeholder:text-gray-500 placeholder:font-extralight placeholder:text-[15px] w-[69%] border-2 border-gray focus:outline-2 outline-[#cbd5e1] min-h-13"
+          placeholder="جست و جو در خبرها و مقاله ها"
+        />
+        <button class="relative">
+          <a
+            href="#header"
+            class="flex gap-1.5 text-brand-50 bg-brand-800 px-4.5 py-2 rounded-xl absolute -top-14.5 right-9.5 transition-all duration-300 hover:-translate-y-0.5 hover:bg-brand-900 active:scale-90"
+            ><i class="ri-search-line"></i>جست‌وجو</a
+          >
+        </button>
+      </section>
+    </main>
   </body>
 </html>
