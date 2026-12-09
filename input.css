@@ -16,6 +16,8 @@
     --color-paper: #f8fafc;
     --color-gray: #e5e7eb;
     --color-gray-500: #64748b;
+    --color-gold: #fdba74;
+    --color-dark: rgba(255,255,255,.12);
 
     --radius-card: 1rem;
     --radius-pill: 999px;
