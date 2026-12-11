@@ -30,3 +30,28 @@
     font-family: Vazirmatn;
     src: url("./assets/font/Vazirmatn-Medium.ttf");
 }
+
+
+
+.navbar::after {
+    overflow: hidden;
+    content: attr(data-icon);
+    color: white;
+    background: var(--color-brand-700);
+    pointer-events: none;
+    opacity: 0;
+    transform: translate(50%);
+    position: absolute;
+    bottom: 100%;
+    right: 50%;
+    transform: translateX(-50%) , translateY(0);
+    transform-origin: center -50%;
+    padding: 5px;
+    border-radius: 8px;
+    font-size: 20px;
+    transition: all 0.3s ;
+}
+
+.navbar:hover::after {
+    opacity: 1;
+}
