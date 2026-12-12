@@ -55,3 +55,17 @@
 .navbar:hover::after {
     opacity: 1;
 }
+
+.form {
+
+    grid-template-areas: 
+    "a a b";
+
+    input {
+        grid-area: a;
+
+    }
+    button {
+        grid-area: b;
+    }
+}
