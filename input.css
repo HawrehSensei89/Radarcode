@@ -1,6 +1,5 @@
 @import "tailwindcss" source("./");
 
-
 @theme {
     --font-vazir: "Vazirmatn", sans-serif;
 
@@ -26,50 +25,46 @@
     /* 384px */
 }
 
+/* فاصله از بالا برای لینک‌های #anchor تا زیر هدر sticky نروند */
+@layer base {
+    html {
+        scroll-padding-top: 6rem;
+    }
+}
+
+/* TODO: بهتر است نسخه variable فونت (Vazirmatn[wght].woff2) را بگیری و
+   font-weight: 100 900 بنویسی تا وزن‌های font-black/bold مصنوعی نشوند. */
 @font-face {
     font-family: Vazirmatn;
     src: url("./assets/font/Vazirmatn-Medium.ttf");
+    font-display: swap;
 }
 
-
-
+/* tooltip نوار پایین */
 .navbar::after {
-    overflow: hidden;
     content: attr(data-icon);
-    color: white;
-    background: var(--color-brand-700);
-    pointer-events: none;
-    opacity: 0;
-    transform: translate(50%);
     position: absolute;
     bottom: 100%;
-    right: 50%;
-    transform: translateX(-50%), translateY(0);
-    transform-origin: center -50%;
+    left: 50%;
+    margin-bottom: 0.5rem;
+    transform: translateX(-50%);
     padding: 5px;
     border-radius: 8px;
+    background: var(--color-brand-700);
+    color: white;
     font-size: 20px;
-    transition: all 0.3s;
+    white-space: nowrap;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.3s;
 }
 
-.navbar:hover::after {
-    opacity: 1;
-}
-
-@media (width >=48rem) {
-    .form {
-
-        grid-template-areas:
-            "a a b";
-
-        input {
-            grid-area: a;
-
-        }
-
-        button {
-            grid-area: b;
-        }
+@media (hover: hover) {
+    .navbar:hover::after {
+        opacity: 1;
     }
+}
 
+.navbar:focus-visible::after {
+    opacity: 1;
 }

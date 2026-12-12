@@ -1,251 +1,397 @@
 <!doctype html>
-<html lang="fa-IR" dir="rtl" class="scroll-smooth md:text-[13px] xl:text[15px]">
+<html lang="fa-IR" dir="rtl" class="motion-safe:scroll-smooth">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, viewport-fit=cover"
+    />
     <title>رادارکد | اخبار فناوری بدون حاشیه</title>
     <link
-      href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css"
+      href="https://cdn.jsdelivr.net/npm/remixicon@4.9.1/fonts/remixicon.css"
       rel="stylesheet"
     />
-    <link rel="icon" href="./assets/icons/favicon.svg" type="image/x-icon" />
+    <link rel="icon" href="./assets/icons/favicon.svg" type="image/svg+xml" />
     <link rel="stylesheet" href="./output.css" />
   </head>
   <body class="font-vazir overflow-x-hidden">
-    <!-- ! fastly news section -->
-    <section class="flex gap-3 bg-brand-900 py-2.5 px-5 md:px-6.5 md:py-3">
-      <h1 class="py-0.5 px-2.5 text-ink bg-accent rounded-pill">خبر فوری</h1>
-      <p class="text-brand-50 self-center font-light">مدل های جدید ai</p>
-    </section>
+    <!-- ! === ==== === Breaking news === ==== === -->
+    <div class="bg-brand-900">
+      <div class="mx-auto flex max-w-7xl gap-3 px-5 py-2.5 md:px-8 md:py-3">
+        <span class="rounded-pill bg-accent px-2.5 py-0.5 text-ink"
+          >خبر فوری</span
+        >
+        <p class="self-center text-brand-50">مدل‌های جدید AI</p>
+      </div>
+    </div>
 
     <!-- ! === ==== === Header === ==== === -->
+    <header id="header" class="sticky top-0 z-50 border-b border-gray bg-paper">
+      <div
+        class="mx-auto flex max-w-7xl items-center justify-between gap-4 px-5 py-2.5 md:px-8 md:py-4"
+      >
+        <a href="#top" class="flex gap-2.5" aria-label="رادارکد، بالای صفحه">
+          <img
+            src="./assets/icons/favicon.svg"
+            alt=""
+            width="32"
+            height="32"
+            class="size-8"
+          />
+          <span class="self-center text-xl font-black"
+            >رادار<span class="text-accent-600">کد</span></span
+          >
+        </a>
 
-    <header
-      class="sticky top-0 z-50 flex justify-between gap-4 border border-gray px-5 py-2.5 content-center bg-paper md:px-6 md:py-4"
-      id="header"
-    >
-      <section class="flex gap-2.5 my-auto">
-        <img src="assets/icons/favicon.svg" alt="icon" class="size-8" />
-        <div class="flex self-center">
-          <h1 class="text-xl font-black">
-            رادار
-            <h1 class="text-accent-600 text-xl font-black">کد</h1>
-          </h1>
-        </div>
-      </section>
-      <section class="my-auto cursor-pointer">
-        <a href="#header"
-          ><i class="ri-search-line border border-gray p-2.5 rounded-xl"></i
-        ></a>
-      </section>
+        <!-- desktop nav -->
+        <nav
+          aria-label="ناوبری اصلی"
+          class="hidden items-center gap-8 font-semibold lg:flex"
+        >
+          <a
+            href="#top"
+            aria-current="page"
+            class="text-ink transition-colors duration-300 hover:text-brand-700 aria-[current=page]:text-brand-700"
+            >خانه</a
+          >
+          <a
+            href="#latest-news"
+            class="text-ink transition-colors duration-300 hover:text-brand-700"
+            >اخبار</a
+          >
+          <a
+            href="#"
+            class="text-ink transition-colors duration-300 hover:text-brand-700"
+            >مقالات</a
+          >
+          <a
+            href="#"
+            class="text-ink transition-colors duration-300 hover:text-brand-700"
+            >ذخیره‌ها</a
+          >
+          <a
+            href="#newsletter"
+            class="text-ink transition-colors duration-300 hover:text-brand-700"
+            >خبرنامه</a
+          >
+        </nav>
+
+        <a
+          href="#search"
+          aria-label="جست‌وجو"
+          class="grid size-10 place-items-center rounded-xl border border-gray transition-colors duration-300 hover:border-brand-600"
+        >
+          <i class="ri-search-line leading-none" aria-hidden="true"></i>
+        </a>
+      </div>
     </header>
 
     <!-- ! === ==== === Main Content === ==== === -->
-
-    <main class="bg-paper px-5 py-7 grid grid-cols-1 gap-7 md:p-8">
-      <!-- * === ==== === Search Box === ==== === -->
-      <section class="flex flex-col items-center gap-3">
-        <h2 class="text-[#c2410c]">اخبار فناوری، بدون حاشیه</h2>
-        <h1 class="text-ink font-black text-3xl">آینده را زودتر بخوانید</h1>
-        <p class="text-gray-500 font-light text-[15px]">
-          هوش مصنوعی، برنامه‌نویسی و فناوری روز
-        </p>
-        <form class="relative w-full max-w-xl">
-          <input
-            type="search"
-            placeholder="جست‌وجو…"
-            class="h-14 w-full rounded-2xl border border-slate-300 bg-white ps-4 pe-28 outline-none focus:border-brand-600 focus:ring-4 focus:ring-brand-50"
-          />
-          <button
-            class="absolute inset-y-1.5 inset-e-1.5 inline-flex items-center rounded-xl bg-brand-800 px-4 font-extrabold text-white transition-all duration-300 cursor-pointer hover:-translate-y-0.5 hover:bg-brand-900 active:scale-90"
-          >
-            جست‌وجو
-          </button>
-        </form>
-      </section>
-      <!-- * === ==== === Banner === ==== === -->
-      <article>
-        <div>
-          <img
-            src="./assets/images/AI News Article Image.png"
-            alt="hero img"
-            class="rounded-t-2xl w-full xl:h-150 object-cover object-center "
-          />
-        </div>
-        <div class="bg-brand-900 p-5 rounded-b-2xl">
-          <h2
-            class="text-ink bg-accent inline-block py-2 px-3.5 rounded-pill font-extrabold mb-3"
-          >
-            ویژه
-          </h2>
-          <h1 class="text-brand-50 font-black text-2xl mb-3">
-            چگونه کدنویسی را عوض می کند؟ A I
-          </h1>
-          <button
-            class="p-4 bg-paper rounded-xl border border-transparent transition-all duration-300 cursor-pointer hover:border-brand-600 active:scale-90 font-bold"
-          >
-            ادامه مطلب
-          </button>
-        </div>
-      </article>
-      <!-- * === ==== === Newest News === ==== === -->
-      <section class="flex flex-col gap-4">
-        <!-- * title -->
-        <div class="flex justify-between">
-          <h1 class="font-semibold text-2xl">تازه ترین خبر ها</h1>
-          <button class="text-brand-700 self-center flex gap-1">
-            همه <i class="ri-arrow-left-line self-center"></i>
-          </button>
-        </div>
-        <!-- * Card Section -->
-        <div class="grid md:grid-cols-2 xl:grid-cols-3 gap-4">
-          <section
-            class="flex flex-col gap-3 bg-white rounded-2xl border-2 border-gray hover:shadow-lg hover:-translate-y-1 transition-all duration-300"
-          >
-            <div class="">
-              <img
-                src="./assets/images/Modern Tech Trends Article.png"
-                alt="news image"
-                class="rounded-t-2xl"
-              />
-            </div>
-            <!-- * info Box -->
-            <div class="flex justify-between p-3 items-center">
-              <h1 class="text-brand-700 font-semibold">هوش مصنوعی</h1>
-              <p class="text-gray-500 flex gap-1">
-                <i class="ri-time-line"></i>2 ساعت پیش
-              </p>
-            </div>
-            <p class="p-3 text-ink font-bold text-2xl">
-              نسل تازه مدل های استدلالی
-            </p>
-          </section>
-
-          <section
-            class="flex flex-col gap-3 bg-white rounded-2xl border-2 border-gray hover:-translate-y-1 hover:shadow-lg transition-all duration-300"
-          >
-            <div class="">
-              <img
-                src="./assets/images/Programming News Thumbnail.png"
-                alt="news image"
-                class="rounded-t-2xl"
-              />
-            </div>
-            <!-- * info Box -->
-            <div class="flex justify-between p-3 items-center">
-              <h1 class="text-brand-700 font-semibold">برنامه نویسی</h1>
-              <p class="text-gray-500 flex gap-1">
-                <i class="ri-time-line"></i>5 ساعت پیش
-              </p>
-            </div>
-            <p class="p-3 text-ink font-bold text-2xl">
-              5 تغییر مهم برنامه نویسی
-            </p>
-          </section>
-
-          <section
-            class="flex flex-col gap-3 bg-white rounded-2xl border-2 border-gray hover:shadow-lg hover:-translate-y-1 transition-all duration-300"
-          >
-            <div class="">
-              <img
-                src="./assets/images/AI News Article Image.png"
-                alt="news image"
-                class="rounded-t-2xl"
-              />
-            </div>
-            <!-- * info Box -->
-            <div class="flex justify-between p-3 items-center">
-              <h1 class="text-brand-700 font-semibold">فناوری</h1>
-              <p class="text-gray-500 flex gap-1">
-                <i class="ri-time-line"></i>امروز
-              </p>
-            </div>
-            <p class="p-3 text-ink font-bold text-2xl">
-              روند های مهم بازار دیجیتال
-            </p>
-          </section>
-        </div>
-      </section>
-      <!-- * === ==== === E-mail === ==== === -->
-      <section
-        class="flex flex-col gap-4 justify-center items-center bg-brand-900 py-7 px-7 rounded-3xl"
+    <main class="bg-paper">
+      <div
+        class="mx-auto grid max-w-7xl grid-cols-1 gap-7 px-5 py-7 md:px-8 md:py-8 lg:gap-14 lg:py-12"
       >
-        <div
-          class="size-12 rounded-pill grid place-items-center text-gold bg-dark"
+        <!-- * === ==== === Search Box === ==== === -->
+        <section
+          id="search"
+          class="flex flex-col items-center gap-3 text-center lg:py-6"
         >
-          <i class="ri-mail-line text-2xl"></i>
-        </div>
-
-        <h1 class="text-gold font-extrabold text-[15px] mb-1.5">
-          خبرهای مهم، نه همه خبرها
-        </h1>
-
-        <p class="font-black text-[29px] leading-1.5 text-brand-50 mb-3">
-          هفته‌ای یک ایمیل
-        </p>
-
-        <form class="grid grid-cols-1 md:grid-cols-2 gap-2 w-full form">
-          <input
-            type="text"
-            placeholder="ایمیل شما"
-            class="bg-paper rounded-xl p-2 transition-all duration-300 outline-none focus:border-brand-900 focus:ring-2 focus:ring-brand-600 font-vazir"
-          />
-          <button
-            class="bg-accent transition-colors duration-300 hover:bg-accent-600 text-ink rounded-xl cursor-pointer py-2.5 px-5 font-vazir"
+          <p class="text-[#c2410c]">اخبار فناوری، بدون حاشیه</p>
+          <h1 class="text-3xl font-black text-ink lg:text-5xl">
+            آینده را زودتر بخوانید
+          </h1>
+          <p class="text-[15px] text-gray-500 lg:text-lg">
+            هوش مصنوعی، برنامه‌نویسی و فناوری روز
+          </p>
+          <form
+            action="#"
+            role="search"
+            class="relative w-full max-w-xl lg:mt-4 lg:max-w-2xl"
           >
-            عضویت
-          </button>
-        </form>
-      </section>
+            <label for="search-input" class="sr-only">جست‌وجو در رادارکد</label>
+            <input
+              id="search-input"
+              name="q"
+              type="search"
+              placeholder="جست‌وجو…"
+              class="h-14 w-full rounded-2xl border border-slate-300 bg-white ps-4 pe-28 outline-none focus:border-brand-600 focus:ring-4 focus:ring-brand-600/25 lg:h-16 lg:ps-6 lg:pe-32"
+            />
+            <button
+              type="submit"
+              class="absolute inset-y-1.5 inset-e-1.5 inline-flex cursor-pointer items-center rounded-xl bg-brand-800 px-4 font-extrabold text-white transition-all duration-300 hover:-translate-y-0.5 hover:bg-brand-900 active:scale-95 lg:px-6"
+            >
+              جست‌وجو
+            </button>
+          </form>
+        </section>
+
+        <!-- * === ==== === Banner === ==== === -->
+        <article
+          class="overflow-hidden rounded-2xl lg:grid lg:grid-cols-[1fr_1.4fr] lg:rounded-3xl"
+        >
+          <div class="aspect-3/2 lg:aspect-auto lg:min-h-112">
+            <img
+              src="./assets/images/AI News Article Image.png"
+              alt="لپ‌تاپ با نمایش شبکه‌ای از نقاط نورانی، نماد هوش مصنوعی"
+              width="1536"
+              height="1024"
+              fetchpriority="high"
+              class="size-full object-cover object-center"
+            />
+          </div>
+          <div
+            class="bg-brand-900 p-5 lg:order-first lg:flex lg:flex-col lg:items-start lg:justify-center lg:p-12"
+          >
+            <span
+              class="mb-3 inline-block rounded-pill bg-accent px-3.5 py-2 font-extrabold text-ink"
+              >ویژه</span
+            >
+            <h2
+              class="mb-3 text-2xl font-black text-brand-50 lg:mb-6 lg:text-4xl lg:leading-snug"
+            >
+              AI چگونه کدنویسی را عوض می‌کند؟
+            </h2>
+            <a
+              href="#"
+              class="inline-block rounded-xl border border-transparent bg-paper p-4 font-bold transition-all duration-300 hover:border-brand-600 active:scale-95 lg:px-8"
+              >ادامه مطلب</a
+            >
+          </div>
+        </article>
+
+        <!-- * === ==== === Newest News === ==== === -->
+        <section id="latest-news" class="flex flex-col gap-4 lg:gap-6">
+          <div class="flex justify-between">
+            <h2 class="text-2xl font-semibold lg:text-3xl">تازه‌ترین خبرها</h2>
+            <a href="#" class="flex gap-1 self-center text-brand-700"
+              >همه
+              <i class="ri-arrow-left-line self-center" aria-hidden="true"></i>
+            </a>
+          </div>
+
+          <div class="grid gap-4 md:grid-cols-2 lg:grid-cols-3 lg:gap-6">
+            <article>
+              <a
+                href="#"
+                class="flex h-full flex-col gap-3 overflow-hidden rounded-2xl border-2 border-gray bg-white transition-all duration-300 hover:-translate-y-1 hover:shadow-lg"
+              >
+                <img
+                  src="./assets/images/Modern Tech Trends Article.png"
+                  alt="لپ‌تاپ و گوشی با آیکون‌های ابر، ایمیل و کره زمین"
+                  width="1536"
+                  height="1024"
+                  loading="lazy"
+                  class="aspect-3/2 w-full object-cover"
+                />
+                <div class="flex items-center justify-between p-3">
+                  <span class="font-semibold text-brand-700">هوش مصنوعی</span>
+                  <span class="flex gap-1 text-gray-500">
+                    <i class="ri-time-line" aria-hidden="true"></i>۲ ساعت پیش
+                  </span>
+                </div>
+                <h3 class="p-3 text-2xl font-bold text-ink">
+                  نسل تازه مدل‌های استدلالی
+                </h3>
+              </a>
+            </article>
+
+            <article>
+              <a
+                href="#"
+                class="flex h-full flex-col gap-3 overflow-hidden rounded-2xl border-2 border-gray bg-white transition-all duration-300 hover:-translate-y-1 hover:shadow-lg"
+              >
+                <img
+                  src="./assets/images/Programming News Thumbnail.png"
+                  alt="کد برنامه‌نویسی روی مانیتور، کنار کیبورد و فنجان قهوه"
+                  width="1536"
+                  height="1024"
+                  loading="lazy"
+                  class="aspect-3/2 w-full object-cover"
+                />
+                <div class="flex items-center justify-between p-3">
+                  <span class="font-semibold text-brand-700">برنامه‌نویسی</span>
+                  <span class="flex gap-1 text-gray-500">
+                    <i class="ri-time-line" aria-hidden="true"></i>۵ ساعت پیش
+                  </span>
+                </div>
+                <h3 class="p-3 text-2xl font-bold text-ink">
+                  ۵ تغییر مهم برنامه‌نویسی
+                </h3>
+              </a>
+            </article>
+
+            <article class="md:col-span-2 lg:col-span-1">
+              <a
+                href="#"
+                class="flex h-full flex-col gap-3 overflow-hidden rounded-2xl border-2 border-gray bg-white transition-all duration-300 hover:-translate-y-1 hover:shadow-lg"
+              >
+                <img
+                  src="./assets/images/AI News Article Image.png"
+                  alt="لپ‌تاپ با نمایش شبکه‌ای از نقاط نورانی"
+                  width="1536"
+                  height="1024"
+                  loading="lazy"
+                  class="aspect-3/2 w-full object-cover md:aspect-3/1 lg:aspect-3/2"
+                />
+                <div class="flex items-center justify-between p-3">
+                  <span class="font-semibold text-brand-700">فناوری</span>
+                  <span class="flex gap-1 text-gray-500">
+                    <i class="ri-time-line" aria-hidden="true"></i>امروز
+                  </span>
+                </div>
+                <h3 class="p-3 text-2xl font-bold text-ink">
+                  روندهای مهم بازار دیجیتال
+                </h3>
+              </a>
+            </article>
+          </div>
+        </section>
+
+        <!-- * === ==== === E-mail === ==== === -->
+        <section
+          id="newsletter"
+          class="relative isolate overflow-hidden rounded-3xl bg-brand-900 px-7 py-7 md:px-10 md:py-10 lg:grid lg:grid-cols-2 lg:items-center lg:gap-16 lg:px-16 lg:py-14"
+        >
+          <!-- decorative glows -->
+          <div
+            aria-hidden="true"
+            class="pointer-events-none absolute -top-24 -left-24 -z-10 hidden size-72 rounded-full bg-accent/20 blur-3xl md:block"
+          ></div>
+          <div
+            aria-hidden="true"
+            class="pointer-events-none absolute -right-20 -bottom-32 -z-10 hidden size-96 rounded-full bg-brand-600/40 blur-3xl md:block"
+          ></div>
+
+          <div
+            class="flex flex-col items-center gap-4 text-center lg:items-start lg:text-start"
+          >
+            <div
+              class="grid size-12 place-items-center rounded-pill bg-dark text-gold"
+            >
+              <i
+                class="ri-mail-line text-2xl leading-none"
+                aria-hidden="true"
+              ></i>
+            </div>
+            <div>
+              <p class="mb-1.5 text-[15px] font-extrabold text-gold">
+                خبرهای مهم، نه همه خبرها
+              </p>
+              <h2
+                class="text-[29px] font-black leading-snug text-brand-50 lg:text-4xl"
+              >
+                هفته‌ای یک ایمیل
+              </h2>
+              <p
+                class="mt-3 hidden max-w-md text-brand-50/75 md:block lg:text-lg"
+              >
+                هر هفته خلاصه‌ای از مهم‌ترین خبرهای فناوری، بدون شلوغی و حاشیه،
+                مستقیم در ایمیل شما.
+              </p>
+            </div>
+          </div>
+
+          <form action="#" class="mt-7 lg:mt-0">
+            <label for="email" class="sr-only">ایمیل شما</label>
+            <div class="flex flex-col gap-2 sm:flex-row sm:gap-3">
+              <input
+                id="email"
+                name="email"
+                type="email"
+                required
+                autocomplete="email"
+                placeholder="ایمیل شما"
+                class="h-12 w-full rounded-xl bg-paper px-4 text-ink outline-none transition-all duration-300 focus:ring-2 focus:ring-accent sm:h-14"
+              />
+              <button
+                type="submit"
+                class="h-12 shrink-0 cursor-pointer rounded-xl bg-accent px-6 font-extrabold text-ink transition-colors duration-300 hover:bg-accent-600 sm:h-14 sm:px-10"
+              >
+                عضویت
+              </button>
+            </div>
+          </form>
+        </section>
+      </div>
     </main>
 
     <!-- ! === ==== === Footer === ==== === -->
-    <footer
-      class="flex justify-between px-5 py-7 border-2 border-gray border-solid mb-20 md:p-8 xl:mb-0"
-    >
-      <section class="flex gap-2.5 my-auto">
-        <img src="assets/icons/favicon.svg" alt="icon" class="size-8" />
-        <div class="flex self-center">
-          <h1 class="text-xl font-black">
-            رادار
-            <h1 class="text-accent-600 text-xl font-black">کد</h1>
-          </h1>
-        </div>
-      </section>
+    <footer class="border-t-2 border-gray bg-white pb-28 lg:pb-0">
+      <div
+        class="mx-auto flex max-w-7xl items-center justify-between gap-6 px-5 py-7 md:px-8 lg:py-10"
+      >
+        <a href="#top" class="flex gap-2.5" aria-label="رادارکد، بالای صفحه">
+          <img
+            src="./assets/icons/favicon.svg"
+            alt=""
+            width="32"
+            height="32"
+            class="size-8"
+          />
+          <span class="self-center text-xl font-black"
+            >رادار<span class="text-accent-600">کد</span></span
+          >
+        </a>
 
-      <section class="text-gray-500">1405 &copy;</section>
+        <nav
+          aria-label="پیوندهای پایین صفحه"
+          class="hidden gap-8 text-gray-500 lg:flex"
+        >
+          <a href="#latest-news" class="transition-colors hover:text-brand-700"
+            >اخبار</a
+          >
+          <a href="#" class="transition-colors hover:text-brand-700">مقالات</a>
+          <a href="#newsletter" class="transition-colors hover:text-brand-700"
+            >خبرنامه</a
+          >
+        </nav>
+
+        <p class="text-gray-500">© ۱۴۰۵</p>
+      </div>
     </footer>
 
-    <!-- ! === ==== === bottom navbar === ==== === -->
-    <nav class="inline-block p-5 fixed w-full bottom-0 bg-white xl:hidden">
-      <ul class="flex justify-between text-3xl relative">
+    <!-- ! === ==== === bottom navbar (mobile + tablet) === ==== === -->
+    <nav
+      aria-label="ناوبری موبایل"
+      class="fixed inset-x-0 bottom-0 z-40 bg-white p-5 pb-[max(1.25rem,env(safe-area-inset-bottom))] lg:hidden"
+    >
+      <ul class="relative mx-auto flex max-w-md justify-between text-3xl">
         <li class="relative">
-          <a href="#header" class="navbar" data-icon="خانه"
-            ><i class="ri-home-9-line"></i
+          <a
+            href="#top"
+            aria-label="خانه"
+            aria-current="page"
+            class="navbar"
+            data-icon="خانه"
+            ><i class="ri-home-9-line" aria-hidden="true"></i
           ></a>
         </li>
         <li class="relative">
-          <a href="" class="navbar" data-icon="اخبار"
-            ><i class="ri-news-line"></i
+          <a
+            href="#latest-news"
+            aria-label="اخبار"
+            class="navbar"
+            data-icon="اخبار"
+            ><i class="ri-news-line" aria-hidden="true"></i
           ></a>
         </li>
         <li class="absolute -top-full left-1/2 -translate-x-1/2">
           <a
-            href=""
-            data-icon="جست و جو"
+            href="#search"
+            aria-label="جست‌وجو"
             class="grid size-16 place-items-center rounded-full border-4 border-white bg-brand-800 text-white shadow-md"
           >
-            <i class="ri-search-line leading-none"></i>
+            <i class="ri-search-line leading-none" aria-hidden="true"></i>
           </a>
         </li>
         <li class="relative">
-          <a href="" class="navbar" data-icon="مقالات"
-            ><i class="ri-article-line"></i
+          <a href="#" aria-label="مقالات" class="navbar" data-icon="مقالات"
+            ><i class="ri-article-line" aria-hidden="true"></i
           ></a>
         </li>
         <li class="relative">
-          <a href="" class="navbar" data-icon="ذخیره"
-            ><i class="ri-bookmark-line"></i
+          <a href="#" aria-label="ذخیره" class="navbar" data-icon="ذخیره"
+            ><i class="ri-bookmark-line" aria-hidden="true"></i
           ></a>
         </li>
       </ul>
